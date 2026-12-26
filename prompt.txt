@@ -1,0 +1,1 @@
+Build a fresh make.fun entry for "One Line You Say to Your Alarm Clock": one line, 1-160 characters, spoken to an alarm clock by someone who does not want to get up. main.py writes it to /output/entry.txt.
